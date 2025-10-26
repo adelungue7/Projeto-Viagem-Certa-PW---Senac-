@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Cadastro — Viagem Certa</title>
+    <link rel="stylesheet" href="../css/global.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="../">Viagem Certa</a>
+      </div>
+    </header>
+
+    <main class="container">
+      <div class="hero">
+        <h1>Crie sua conta</h1>
+        <p>Cadastro rápido para começar a reservar o carro ideal.</p>
+      </div>
+
+      <div class="card" style="max-width:520px;margin-top:1rem;">
+        <form id="registerForm" aria-label="Formulário de cadastro">
+          <div class="field">
+            <label for="name">Nome completo</label>
+            <input id="name" name="name" type="text" required />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required />
+          </div>
+          <div class="field">
+            <label for="password">Senha</label>
+            <input id="password" name="password" type="password" required />
+          </div>
+          <div class="field">
+            <label for="phone">Telefone</label>
+            <input id="phone" name="phone" type="tel" />
+          </div>
+          <div class="field">
+            <label for="cpf">CPF</label>
+            <input id="cpf" name="cpf" type="text" />
+          </div>
+          <div class="actions">
+            <button class="btn" type="submit">Criar conta</button>
+          </div>
+        </form>
+      </div>
+    </main>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/register.js"></script>
+  </body>
+</html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Perfil — Viagem Certa</title>
+    <link rel="stylesheet" href="../css/global.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="../">Viagem Certa</a>
+      </div>
+    </header>
+
+    <main class="container">
+      <h1>Perfil</h1>
+      <div id="profileArea" class="card" style="max-width:700px;padding:1rem;margin-top:1rem">
+        <p>Carregando...</p>
+      </div>
+      <div style="max-width:700px;margin-top:1rem">
+        <button id="logoutBtn" class="btn" style="background:#dc3545">Sair</button>
+      </div>
+    </main>
+
+    <script>
+      document.addEventListener('DOMContentLoaded', ()=>{
+        const area = document.getElementById('profileArea');
+        let user = null;
+        try{ user = JSON.parse(localStorage.getItem('viagemcerta_user')) }catch(e){ console.warn(e) }
+        if(!user){
+          area.innerHTML = '<p>Você não está autenticado. <a href="login.html">Entrar</a></p>';
+          return;
+        }
+        area.innerHTML = `<p>Olá, <strong>${user.name || user.email}</strong></p><p>Email: ${user.email}</p><p>Histórico de reservas: (em desenvolvimento)</p>`;
+        // logout
+        const lb = document.getElementById('logoutBtn');
+        if(lb){ lb.addEventListener('click', ()=>{ localStorage.removeItem('viagemcerta_user'); window.location.href='login.html'; }) }
+      });
+    </script>
+  </body>
+</html>

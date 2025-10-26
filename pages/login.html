@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Entrar — Viagem Certa</title>
+    <link rel="stylesheet" href="../css/global.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="../">Viagem Certa</a>
+      </div>
+    </header>
+
+    <main class="container">
+      <div class="auth-layout">
+        <div class="auth-promo">
+          <h2>Viagem Certa</h2>
+          <p>Reserve seu carro com confiança. Preços transparentes e atendimento rápido — tudo online.</p>
+          <p style="margin-top:1rem"><a href="../pages/cars.html" class="btn" style="background:white;color:#007BFF">Ver carros</a></p>
+        </div>
+        <div class="auth-card">
+          <div class="card">
+            <h1 style="margin-top:0">Entrar</h1>
+            <form id="loginForm" aria-label="Formulário de login">
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" placeholder="seu@exemplo.com" required />
+              </div>
+              <div class="field">
+                <label for="password">Senha</label>
+                <input id="password" name="password" type="password" placeholder="********" required />
+              </div>
+              <div class="actions">
+                <button class="btn" type="submit">Entrar</button>
+              </div>
+            </form>
+            <p style="margin-top:.5rem">Não tem conta? <a href="register.html">Cadastre-se</a></p>
+            <p style="margin-top:.5rem;font-size:.9rem;color:#666">Usuário de teste: <strong>aluno@exemplo.com</strong> / <strong>senha123</strong></p>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <p>Não tem conta? <a href="register.html">Cadastre-se</a></p>
+    <p style="margin-top:.25rem"><a href="cars.html">Ver carros disponíveis</a></p>
+    <script src="../js/api.js"></script>
+    <script src="../js/auth.js"></script>
+  </body>
+</html>

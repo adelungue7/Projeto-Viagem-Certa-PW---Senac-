@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Carros — Viagem Certa</title>
+    <link rel="stylesheet" href="../css/global.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="../">Viagem Certa</a>
+        <nav class="nav-links"><a href="login.html">Entrar</a><a href="register.html">Cadastrar</a></nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <div class="hero">
+        <h1>Escolha seu carro</h1>
+        <p>Veículos verificados. Selecione para ver detalhes e reservar.</p>
+      </div>
+
+      <section>
+        <div class="cars-tabs" style="display:flex;gap:.5rem;align-items:center;margin-top:1rem;flex-wrap:wrap">
+          <button class="pill active" data-cat="all">Destaque</button>
+          <button class="pill" data-cat="destaque">Em destaque</button>
+          <button class="pill" data-cat="sedans">Sedans</button>
+          <button class="pill" data-cat="populares">Populares</button>
+          <button class="pill" data-cat="promocoes">Promoções</button>
+        </div>
+
+        <div id="featuredArea" style="margin-top:1rem"></div>
+
+        <section class="cars-grid" id="carsGrid">
+          <!-- cards injetados aqui -->
+        </section>
+      </section>
+    </main>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/cars.js"></script>
+  </body>
+</html>
